@@ -1,5 +1,5 @@
 {
- "built": "2026-11-29T19:11:01.014153+00:00",
+ "built": "2026-11-29T22:06:33.600267+00:00",
  "week": 12,
  "leagues": [
   {
@@ -10,25 +10,25 @@
    "week": 12,
    "me": "Team Bonah",
    "opp": "LaPorta Potties",
-   "my_total": 112.07,
-   "opp_total": 135.65,
+   "my_total": 112.5,
+   "opp_total": 134.55,
    "h2h": [
     {
      "slot": "QB",
      "me": "Dak Prescott",
-     "mp": 19.52,
+     "mp": 19.57,
      "mi": "Active",
      "opp": "Kirk Cousins",
-     "op": 17.41,
+     "op": 17.4,
      "oi": "Active"
     },
     {
      "slot": "RB",
      "me": "Kyren Williams",
-     "mp": 16.79,
+     "mp": 17.09,
      "mi": "Active",
      "opp": "Derrick Henry",
-     "op": 14.62,
+     "op": 14.61,
      "oi": "Active"
     },
     {
@@ -37,25 +37,25 @@
      "mp": 15.68,
      "mi": "Active",
      "opp": "Chuba Hubbard",
-     "op": 17.68,
+     "op": 17.55,
      "oi": "Active"
     },
     {
      "slot": "WR",
      "me": "CeeDee Lamb",
-     "mp": 20.34,
+     "mp": 20.35,
      "mi": "Active",
      "opp": "Ja'Marr Chase",
-     "op": 23.58,
+     "op": 23.54,
      "oi": "Active"
     },
     {
      "slot": "WR",
      "me": "Mike Evans",
-     "mp": 13.24,
-     "mi": "Questionable",
+     "mp": 13.26,
+     "mi": "Active",
      "opp": "Matthew Golden",
-     "op": 16.69,
+     "op": 16.02,
      "oi": "Active"
     },
     {
@@ -64,7 +64,7 @@
      "mp": 0.0,
      "mi": "Questionable",
      "opp": "Sam LaPorta",
-     "op": 10.8,
+     "op": 10.86,
      "oi": "Active"
     },
     {
@@ -73,22 +73,22 @@
      "mp": 10.29,
      "mi": "Active",
      "opp": "Bucky Irving",
-     "op": 20.98,
+     "op": 20.97,
      "oi": "Active"
     },
     {
      "slot": "FLEX",
      "me": "Deebo Samuel Sr.",
-     "mp": 9.89,
+     "mp": 9.91,
      "mi": "Active",
      "opp": "Courtland Sutton",
-     "op": 7.44,
+     "op": 7.15,
      "oi": "Active"
     },
     {
      "slot": "D/ST",
      "me": "Jets D/ST",
-     "mp": 6.32,
+     "mp": 6.35,
      "mi": "",
      "opp": "Seahawks D/ST",
      "op": 6.45,
@@ -101,7 +101,7 @@
      "p": "TE",
      "t": "MIN",
      "slot": "BN",
-     "pr": 10.9,
+     "pr": 10.89,
      "i": "Active"
     },
     {
@@ -109,15 +109,7 @@
      "p": "RB",
      "t": "TB",
      "slot": "BN",
-     "pr": 9.24,
-     "i": "Active"
-    },
-    {
-     "n": "Rico Dowdle",
-     "p": "RB",
-     "t": "PIT",
-     "slot": "BN",
-     "pr": 8.73,
+     "pr": 9.23,
      "i": "Active"
     },
     {
@@ -125,8 +117,16 @@
      "p": "WR",
      "t": "MIA",
      "slot": "BN",
-     "pr": 8.55,
+     "pr": 8.54,
      "i": "Questionable"
+    },
+    {
+     "n": "Rico Dowdle",
+     "p": "RB",
+     "t": "PIT",
+     "slot": "BN",
+     "pr": 8.52,
+     "i": "Active"
     },
     {
      "n": "Kyle Pitts Sr.",
@@ -142,14 +142,14 @@
      "t": "WSH",
      "slot": "BN",
      "pr": 7.5,
-     "i": "Active"
+     "i": "Questionable"
     },
     {
      "n": "Audric Estime",
      "p": "RB",
      "t": "NO",
      "slot": "BN",
-     "pr": 4.63,
+     "pr": 5.0,
      "i": "Active"
     },
     {
@@ -255,22 +255,22 @@
    "week": 12,
    "me": "Yurang Diesel",
    "opp": "Achane To My Dingalang",
-   "my_total": 117.36,
-   "opp_total": 78.23,
+   "my_total": 117.54,
+   "opp_total": 77.84,
    "h2h": [
     {
      "slot": "QB",
      "me": "Bryce Young",
-     "mp": 14.19,
+     "mp": 14.17,
      "mi": "Active",
      "opp": "Caleb Williams",
-     "op": 16.0,
+     "op": 15.9,
      "oi": "Questionable"
     },
     {
      "slot": "RB",
      "me": "Kyren Williams",
-     "mp": 16.79,
+     "mp": 17.09,
      "mi": "Active",
      "opp": "Seth McGowan",
      "op": 0.0,
@@ -288,16 +288,16 @@
     {
      "slot": "WR",
      "me": "Ja'Marr Chase",
-     "mp": 23.58,
+     "mp": 23.54,
      "mi": "Active",
      "opp": "Courtland Sutton",
-     "op": 7.44,
+     "op": 7.15,
      "oi": "Active"
     },
     {
      "slot": "WR",
      "me": "Nico Collins",
-     "mp": 15.25,
+     "mp": 15.24,
      "mi": "Active",
      "opp": "Jalen Coker",
      "op": 9.02,
@@ -309,7 +309,7 @@
      "mp": 11.46,
      "mi": "Active",
      "opp": "Colston Loveland",
-     "op": 10.5,
+     "op": 10.48,
      "oi": "Doubtful"
     },
     {
@@ -327,16 +327,16 @@
      "mp": 6.7,
      "mi": "",
      "opp": "Jets D/ST",
-     "op": 6.32,
+     "op": 6.35,
      "oi": ""
     },
     {
      "slot": "K",
      "me": "Cairo Santos",
-     "mp": 8.86,
+     "mp": 8.81,
      "mi": "Active",
      "opp": "Ka'imi Fairbairn",
-     "op": 9.77,
+     "op": 9.76,
      "oi": "Active"
     }
    ],
@@ -346,7 +346,7 @@
      "p": "TE",
      "t": "CIN",
      "slot": "BN",
-     "pr": 9.64,
+     "pr": 9.61,
      "i": "Active"
     },
     {
@@ -354,7 +354,7 @@
      "p": "WR",
      "t": "PHI",
      "slot": "BN",
-     "pr": 8.34,
+     "pr": 8.27,
      "i": "Active"
     },
     {
@@ -378,7 +378,7 @@
      "p": "RB",
      "t": "NO",
      "slot": "BN",
-     "pr": 6.57,
+     "pr": 6.54,
      "i": "Active"
     },
     {
@@ -386,7 +386,7 @@
      "p": "WR",
      "t": "PIT",
      "slot": "IR",
-     "pr": 4.71,
+     "pr": 4.53,
      "i": "Active"
     },
     {
@@ -518,7 +518,7 @@
    "me": "lukekenney",
    "opp": "Cspence1231",
    "my_total": 132.84,
-   "opp_total": 105.98,
+   "opp_total": 105.95,
    "h2h": [
     {
      "slot": "QB",
@@ -580,7 +580,7 @@
      "mp": 15.2,
      "mi": "",
      "opp": "Tyler Allgeier ARI",
-     "op": 10.09,
+     "op": 10.06,
      "oi": ""
     },
     {
@@ -624,7 +624,7 @@
      "p": "RB",
      "t": "TB",
      "i": "",
-     "pr": 6.12
+     "pr": 6.13
     },
     {
      "n": "Michael Pittman Jr.",
@@ -745,8 +745,8 @@
    "week": 12,
    "me": "lukekenney",
    "opp": "Cesar\u2019s Conquest",
-   "my_total": 132.49,
-   "opp_total": 148.11,
+   "my_total": 133.7,
+   "opp_total": 148.19,
    "h2h": [
     {
      "slot": "QB",
@@ -790,13 +790,13 @@
      "mp": 15.38,
      "mi": "",
      "opp": "Jaxon Smith-Njigba SEA",
-     "op": 23.92,
+     "op": 24.0,
      "oi": ""
     },
     {
      "slot": "TE",
      "me": "George Kittle SF",
-     "mp": 10.85,
+     "mp": 12.06,
      "mi": "",
      "opp": "Colston Loveland CHI",
      "op": 12.38,
