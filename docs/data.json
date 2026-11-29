@@ -1,5 +1,5 @@
 {
- "built": "2026-11-29T22:06:33.600267+00:00",
+ "built": "2026-11-29T22:37:56.754076+00:00",
  "week": 12,
  "leagues": [
   {
@@ -142,7 +142,7 @@
      "t": "WSH",
      "slot": "BN",
      "pr": 7.5,
-     "i": "Questionable"
+     "i": "Active"
     },
     {
      "n": "Audric Estime",
@@ -518,7 +518,7 @@
    "me": "lukekenney",
    "opp": "Cspence1231",
    "my_total": 132.84,
-   "opp_total": 105.95,
+   "opp_total": 105.96,
    "h2h": [
     {
      "slot": "QB",
@@ -553,7 +553,7 @@
      "mp": 15.31,
      "mi": "",
      "opp": "Jalen Coker CAR",
-     "op": 11.16,
+     "op": 11.17,
      "oi": ""
     },
     {
@@ -746,7 +746,7 @@
    "me": "lukekenney",
    "opp": "Cesar\u2019s Conquest",
    "my_total": 133.7,
-   "opp_total": 148.19,
+   "opp_total": 148.18,
    "h2h": [
     {
      "slot": "QB",
@@ -817,7 +817,7 @@
      "mp": 16.21,
      "mi": "Out",
      "opp": "Quinshon Judkins CLE",
-     "op": 13.68,
+     "op": 13.67,
      "oi": ""
     },
     {
@@ -871,7 +871,7 @@
      "p": "TE",
      "t": "CLE",
      "i": "",
-     "pr": 10.71
+     "pr": 10.73
     },
     {
      "n": "Makai Lemon",
