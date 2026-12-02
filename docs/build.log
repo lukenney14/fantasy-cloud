@@ -1,10 +1,9 @@
-[07:54:05] build start, season 2026
-[07:54:50]   fetch attempt 1/3 failed for https://api.sleeper.app/v1/state/nfl: <urlopen error _ssl.c:994: The handshake operation timed out>
-[07:54:50] week 13, season 2026
-[07:54:50]   trimmed player map: 4267 entries
-[07:54:50] projections: 9418 entries
-[07:54:50] building Wellington SZN5 (Sleeper)
-[07:54:54] building Muppets (Sleeper)
-[07:55:07] building W League (ESPN)
-[07:55:08] building Beta Fantasy 2026 (ESPN)
-[07:55:08]   dynasty values: 839 rows
+[08:51:09] build start, season 2026
+[08:51:09] week 13, season 2026
+[08:51:09]   trimmed player map: 4267 entries
+[08:51:09] projections: 9418 entries
+[08:51:09] building Wellington SZN5 (Sleeper)
+[08:51:12] building Muppets (Sleeper)
+[08:51:15] building W League (ESPN)
+[08:51:15] building Beta Fantasy 2026 (ESPN)
+[08:51:16]   dynasty values: 839 rows

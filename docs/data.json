@@ -1,5 +1,5 @@
 {
- "built": "2026-12-02T07:54:05.275669+00:00",
+ "built": "2026-12-02T08:51:09.078117+00:00",
  "week": 13,
  "leagues": [
   {
@@ -10,7 +10,7 @@
    "week": 13,
    "me": "Team Bonah",
    "opp": "Is that Braxton?",
-   "my_total": 118.04,
+   "my_total": 125.54,
    "opp_total": 108.78,
    "h2h": [
     {
@@ -87,8 +87,8 @@
     },
     {
      "slot": "D/ST",
-     "me": "Jets D/ST",
-     "mp": 0.0,
+     "me": "Eagles D/ST",
+     "mp": 7.5,
      "mi": "",
      "opp": "Jaguars D/ST",
      "op": 5.33,
@@ -102,6 +102,14 @@
      "t": "DAL",
      "slot": "BN",
      "pr": 17.25,
+     "i": "Active"
+    },
+    {
+     "n": "Malachi Fields",
+     "p": "WR",
+     "t": "NYG",
+     "slot": "BN",
+     "pr": 10.1,
      "i": "Active"
     },
     {
@@ -134,14 +142,6 @@
      "t": "PIT",
      "slot": "BN",
      "pr": 7.78,
-     "i": "Active"
-    },
-    {
-     "n": "Audric Estime",
-     "p": "RB",
-     "t": "NO",
-     "slot": "BN",
-     "pr": 4.69,
      "i": "Active"
     },
     {
@@ -349,19 +349,27 @@
      "i": "Active"
     },
     {
+     "n": "Chimere Dike",
+     "p": "WR",
+     "t": "TEN",
+     "slot": "BN",
+     "pr": 9.73,
+     "i": "Active"
+    },
+    {
+     "n": "RJ Harvey",
+     "p": "RB",
+     "t": "DEN",
+     "slot": "BN",
+     "pr": 7.75,
+     "i": "Injury Reserve"
+    },
+    {
      "n": "Hunter Henry",
      "p": "TE",
      "t": "NE",
      "slot": "BN",
      "pr": 7.45,
-     "i": "Active"
-    },
-    {
-     "n": "Mike Gesicki",
-     "p": "TE",
-     "t": "CIN",
-     "slot": "BN",
-     "pr": 6.79,
      "i": "Active"
     },
     {
@@ -387,14 +395,6 @@
      "slot": "BN",
      "pr": 4.09,
      "i": "Active"
-    },
-    {
-     "n": "Bam Knight",
-     "p": "RB",
-     "t": "ARI",
-     "slot": "BN",
-     "pr": 0.0,
-     "i": "Doubtful"
     }
    ],
    "free": [
@@ -529,7 +529,7 @@
      "mi": "Questionable",
      "opp": "Ollie Gordon II MIA",
      "op": 9.53,
-     "oi": "Questionable"
+     "oi": ""
     },
     {
      "slot": "RB",
@@ -562,7 +562,7 @@
      "slot": "TE",
      "me": "Tyler Higbee LAR",
      "mp": 7.15,
-     "mi": "Out",
+     "mi": "Questionable",
      "opp": "George Kittle SF",
      "op": 13.27,
      "oi": ""
@@ -606,11 +606,11 @@
    ],
    "bench": [
     {
-     "n": "Keon Coleman",
+     "n": "Germie Bernard",
      "p": "WR",
-     "t": "BUF",
+     "t": "PIT",
      "i": "",
-     "pr": 7.98
+     "pr": 7.28
     },
     {
      "n": "Michael Pittman Jr.",
@@ -618,6 +618,13 @@
      "t": "PIT",
      "i": "",
      "pr": 6.22
+    },
+    {
+     "n": "Corey Kiner",
+     "p": "RB",
+     "t": "NE",
+     "i": "",
+     "pr": 5.16
     },
     {
      "n": "Braelon Allen",
@@ -641,9 +648,7 @@
      "pr": 0.0
     }
    ],
-   "free": [
-    "Keon Coleman (8.0) over Kenny Gainwell TB (5.9) at FLEX"
-   ],
+   "free": [],
    "standings": [
     {
      "team": "Commisioner\u2019s Exempt List",
@@ -756,7 +761,7 @@
      "slot": "RB",
      "me": "Kenneth Walker III KC",
      "mp": 17.4,
-     "mi": "Out",
+     "mi": "",
      "opp": "Rico Dowdle PIT",
      "op": 9.13,
      "oi": ""
@@ -783,7 +788,7 @@
      "slot": "WR",
      "me": "Christian Watson GB",
      "mp": 17.01,
-     "mi": "Out",
+     "mi": "Questionable",
      "opp": "Caleb Douglas MIA",
      "op": 8.2,
      "oi": ""
@@ -859,7 +864,7 @@
      "p": "TE",
      "t": "CLE",
      "i": "",
-     "pr": 11.04
+     "pr": 11.03
     },
     {
      "n": "Cam Skattebo",
@@ -907,7 +912,7 @@
      "n": "Roschon Johnson",
      "p": "RB",
      "t": "CHI",
-     "i": "Out",
+     "i": "Questionable",
      "pr": 0.0
     },
     {
