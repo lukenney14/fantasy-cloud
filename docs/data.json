@@ -1,5 +1,5 @@
 {
- "built": "2026-12-06T22:19:30.403883+00:00",
+ "built": "2026-12-06T22:44:19.126683+00:00",
  "week": 13,
  "leagues": [
   {
@@ -511,7 +511,7 @@
    "me": "lukekenney",
    "opp": "dylanbresnahan",
    "my_total": 110.27,
-   "opp_total": 125.79,
+   "opp_total": 125.73,
    "h2h": [
     {
      "slot": "QB",
@@ -519,7 +519,7 @@
      "mp": 17.0,
      "mi": "",
      "opp": "C.J. Stroud HOU",
-     "op": 18.08,
+     "op": 18.02,
      "oi": ""
     },
     {
@@ -610,7 +610,7 @@
      "p": "WR",
      "t": "PIT",
      "i": "Questionable",
-     "pr": 6.13
+     "pr": 6.12
     },
     {
      "n": "Corey Kiner",
@@ -748,13 +748,13 @@
    "week": 13,
    "me": "lukekenney",
    "opp": "Autopick Entourage",
-   "my_total": 133.79,
+   "my_total": 133.74,
    "opp_total": 98.88,
    "h2h": [
     {
      "slot": "QB",
      "me": "C.J. Stroud HOU",
-     "mp": 17.13,
+     "mp": 17.08,
      "mi": "",
      "opp": "Bryce Young CAR",
      "op": 14.63,
