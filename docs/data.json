@@ -1,5 +1,5 @@
 {
- "built": "2026-12-06T19:14:25.357575+00:00",
+ "built": "2026-12-06T22:19:30.403883+00:00",
  "week": 13,
  "leagues": [
   {
@@ -10,7 +10,7 @@
    "week": 13,
    "me": "Team Bonah",
    "opp": "Is that Braxton?",
-   "my_total": 123.13,
+   "my_total": 123.12,
    "opp_total": 110.04,
    "h2h": [
     {
@@ -61,7 +61,7 @@
     {
      "slot": "TE",
      "me": "T.J. Hockenson",
-     "mp": 12.07,
+     "mp": 12.06,
      "mi": "Active",
      "opp": "Tucker Kraft",
      "op": 9.41,
@@ -279,7 +279,7 @@
      "slot": "RB",
      "me": "RJ Harvey",
      "mp": 8.74,
-     "mi": "Questionable",
+     "mi": "Active",
      "opp": "Jaylen Warren",
      "op": 13.92,
      "oi": "Active"
@@ -510,13 +510,13 @@
    "week": 13,
    "me": "lukekenney",
    "opp": "dylanbresnahan",
-   "my_total": 110.14,
-   "opp_total": 125.78,
+   "my_total": 110.27,
+   "opp_total": 125.79,
    "h2h": [
     {
      "slot": "QB",
      "me": "Dak Prescott DAL",
-     "mp": 16.99,
+     "mp": 17.0,
      "mi": "",
      "opp": "C.J. Stroud HOU",
      "op": 18.08,
@@ -529,12 +529,12 @@
      "mi": "",
      "opp": "RJ Harvey DEN",
      "op": 9.72,
-     "oi": "Questionable"
+     "oi": ""
     },
     {
      "slot": "RB",
      "me": "Aaron Jones Sr. MIN",
-     "mp": 11.76,
+     "mp": 11.82,
      "mi": "",
      "opp": "Chase Brown CIN",
      "op": 11.92,
@@ -544,15 +544,15 @@
      "slot": "WR",
      "me": "Matthew Golden GB",
      "mp": 17.17,
-     "mi": "",
+     "mi": "Questionable",
      "opp": "CeeDee Lamb DAL",
-     "op": 17.45,
+     "op": 17.46,
      "oi": ""
     },
     {
      "slot": "WR",
      "me": "Justin Jefferson MIN",
-     "mp": 16.98,
+     "mp": 17.04,
      "mi": "",
      "opp": "Tetairoa McMillan CAR",
      "op": 13.37,
@@ -749,7 +749,7 @@
    "me": "lukekenney",
    "opp": "Autopick Entourage",
    "my_total": 133.79,
-   "opp_total": 98.9,
+   "opp_total": 98.88,
    "h2h": [
     {
      "slot": "QB",
@@ -757,7 +757,7 @@
      "mp": 17.13,
      "mi": "",
      "opp": "Bryce Young CAR",
-     "op": 14.59,
+     "op": 14.63,
      "oi": ""
     },
     {
@@ -782,7 +782,7 @@
      "slot": "WR",
      "me": "Matthew Golden GB",
      "mp": 17.2,
-     "mi": "",
+     "mi": "Questionable",
      "opp": "Caleb Douglas MIA",
      "op": 8.22,
      "oi": ""
@@ -820,7 +820,7 @@
      "mp": 14.68,
      "mi": "",
      "opp": "Zach Charbonnet SEA",
-     "op": 16.41,
+     "op": 16.35,
      "oi": ""
     },
     {
@@ -839,7 +839,7 @@
      "p": "QB",
      "t": "MIN",
      "i": "",
-     "pr": 17.06
+     "pr": 17.14
     },
     {
      "n": "Joe Milton",
