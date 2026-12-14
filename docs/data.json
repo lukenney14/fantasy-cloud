@@ -1,5 +1,5 @@
 {
- "built": "2026-12-14T02:26:19.556487+00:00",
+ "built": "2026-12-14T05:32:25.629018+00:00",
  "week": 14,
  "leagues": [
   {
@@ -576,7 +576,7 @@
     {
      "slot": "FLEX",
      "me": "Germie Bernard PIT",
-     "mp": 7.22,
+     "mp": 7.26,
      "mi": "",
      "opp": "Saquon Barkley PHI",
      "op": 13.02,
@@ -594,7 +594,7 @@
     {
      "slot": "K",
      "me": "Cam Little JAX",
-     "mp": 9.55,
+     "mp": 9.51,
      "mi": "",
      "opp": "Trey Smack GB",
      "op": 9.02,
@@ -630,7 +630,7 @@
      "p": "WR",
      "t": "PIT",
      "i": "",
-     "pr": 6.31
+     "pr": 6.35
     },
     {
      "n": "Davante Adams",
@@ -752,7 +752,7 @@
    "me": "lukekenney",
    "opp": "Baby Kyler",
    "my_total": 133.84,
-   "opp_total": 137.67,
+   "opp_total": 137.66,
    "h2h": [
     {
      "slot": "QB",
@@ -832,7 +832,7 @@
      "mp": 7.95,
      "mi": "",
      "opp": "Cam Little JAX",
-     "op": 8.76,
+     "op": 8.75,
      "oi": ""
     }
    ],
@@ -926,7 +926,7 @@
      "p": "WR",
      "t": "PIT",
      "i": "",
-     "pr": 1.51
+     "pr": 1.52
     },
     {
      "n": "Ricky Pearsall",
