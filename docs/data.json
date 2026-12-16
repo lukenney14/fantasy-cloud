@@ -1,5 +1,5 @@
 {
- "built": "2026-12-16T04:43:24.705729+00:00",
+ "built": "2026-12-16T04:59:32.563340+00:00",
  "week": 15,
  "leagues": [
   {
@@ -510,7 +510,7 @@
    "week": 15,
    "me": "lukekenney",
    "opp": "Smokin\u2019 Flowers",
-   "my_total": 123.97,
+   "my_total": 124.02,
    "opp_total": 149.79,
    "h2h": [
     {
@@ -528,7 +528,7 @@
      "mp": 12.12,
      "mi": "",
      "opp": "James Cook III BUF",
-     "op": 18.98,
+     "op": 19.05,
      "oi": ""
     },
     {
@@ -579,10 +579,10 @@
     {
      "slot": "FLEX",
      "me": "Cam Skattebo NYG",
-     "mp": 12.15,
+     "mp": 12.2,
      "mi": "",
      "opp": "Luther Burden III CHI",
-     "op": 14.11,
+     "op": 14.04,
      "oi": ""
     },
     {
@@ -748,8 +748,8 @@
    "week": 15,
    "me": "lukekenney",
    "opp": "Cookie Rats",
-   "my_total": 139.6,
-   "opp_total": 128.68,
+   "my_total": 139.63,
+   "opp_total": 128.83,
    "h2h": [
     {
      "slot": "QB",
@@ -766,7 +766,7 @@
      "mp": 22.34,
      "mi": "",
      "opp": "James Cook III BUF",
-     "op": 19.09,
+     "op": 19.16,
      "oi": ""
     },
     {
@@ -802,13 +802,13 @@
      "mp": 14.87,
      "mi": "",
      "opp": "Isaiah Likely NYG",
-     "op": 13.33,
+     "op": 13.41,
      "oi": ""
     },
     {
      "slot": "FLEX",
      "me": "Malik Nabers NYG",
-     "mp": 14.21,
+     "mp": 14.24,
      "mi": "",
      "opp": "Zay Flowers BAL",
      "op": 16.55,
@@ -846,14 +846,14 @@
      "p": "WR",
      "t": "CHI",
      "i": "",
-     "pr": 13.42
+     "pr": 13.34
     },
     {
      "n": "Cam Skattebo",
      "p": "RB",
      "t": "NYG",
      "i": "",
-     "pr": 12.24
+     "pr": 12.29
     },
     {
      "n": "Jameson Williams",
@@ -867,7 +867,7 @@
      "p": "TE",
      "t": "CLE",
      "i": "",
-     "pr": 10.67
+     "pr": 10.75
     },
     {
      "n": "Joe Milton",
