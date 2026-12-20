@@ -1,5 +1,5 @@
 {
- "built": "2026-12-20T16:05:08.689883+00:00",
+ "built": "2026-12-20T19:14:26.647768+00:00",
  "week": 15,
  "leagues": [
   {
@@ -355,7 +355,7 @@
      "t": "MIA",
      "slot": "BN",
      "pr": 8.11,
-     "i": "Active"
+     "i": "Questionable"
     },
     {
      "n": "Ryan Flournoy",
@@ -511,8 +511,8 @@
    "week": 15,
    "me": "lukekenney",
    "opp": "Didnt want any of yall",
-   "my_total": 126.65,
-   "opp_total": 142.17,
+   "my_total": 127.67,
+   "opp_total": 142.18,
    "h2h": [
     {
      "slot": "QB",
@@ -520,13 +520,13 @@
      "mp": 15.02,
      "mi": "",
      "opp": "Baker Mayfield TB",
-     "op": 19.02,
+     "op": 18.9,
      "oi": ""
     },
     {
      "slot": "RB",
      "me": "Rhamondre Stevenson NE",
-     "mp": 12.43,
+     "mp": 13.32,
      "mi": "",
      "opp": "Jonah Coleman DEN",
      "op": 15.87,
@@ -544,7 +544,7 @@
     {
      "slot": "WR",
      "me": "Matthew Golden GB",
-     "mp": 18.76,
+     "mp": 18.94,
      "mi": "",
      "opp": "Amon-Ra St. Brown DET",
      "op": 18.64,
@@ -556,13 +556,13 @@
      "mp": 18.98,
      "mi": "",
      "opp": "Carnell Tate TEN",
-     "op": 16.1,
-     "oi": ""
+     "op": 16.23,
+     "oi": "Questionable"
     },
     {
      "slot": "TE",
      "me": "Tyler Warren IND",
-     "mp": 11.29,
+     "mp": 11.4,
      "mi": "",
      "opp": "Travis Kelce KC",
      "op": 11.73,
@@ -580,7 +580,7 @@
     {
      "slot": "FLEX",
      "me": "Cam Skattebo NYG",
-     "mp": 12.02,
+     "mp": 11.9,
      "mi": "",
      "opp": "Brock Bowers LV",
      "op": 16.59,
@@ -589,7 +589,7 @@
     {
      "slot": "K",
      "me": "Cam Little JAX",
-     "mp": 8.96,
+     "mp": 8.92,
      "mi": "",
      "opp": "Will Reichard MIN",
      "op": 10.02,
@@ -750,16 +750,16 @@
    "week": 15,
    "me": "lukekenney",
    "opp": "The Reign of Ringo",
-   "my_total": 143.26,
-   "opp_total": 140.38,
+   "my_total": 144.46,
+   "opp_total": 140.9,
    "h2h": [
     {
      "slot": "QB",
      "me": "C.J. Stroud HOU",
-     "mp": 16.96,
+     "mp": 17.03,
      "mi": "",
      "opp": "Jordan Love GB",
-     "op": 22.5,
+     "op": 22.81,
      "oi": ""
     },
     {
@@ -774,16 +774,16 @@
     {
      "slot": "RB",
      "me": "Chase Brown CIN",
-     "mp": 17.07,
+     "mp": 17.33,
      "mi": "",
      "opp": "Josh Jacobs GB",
-     "op": 17.36,
+     "op": 17.57,
      "oi": ""
     },
     {
      "slot": "WR",
      "me": "Matthew Golden GB",
-     "mp": 18.79,
+     "mp": 18.97,
      "mi": "",
      "opp": "CeeDee Lamb DAL",
      "op": 19.43,
@@ -792,7 +792,7 @@
     {
      "slot": "WR",
      "me": "Christian Watson GB",
-     "mp": 18.02,
+     "mp": 18.26,
      "mi": "",
      "opp": "Ladd McConkey LAC",
      "op": 14.11,
@@ -819,7 +819,7 @@
     {
      "slot": "FLEX",
      "me": "Chris Olave NO",
-     "mp": 13.56,
+     "mp": 14.06,
      "mi": "",
      "opp": "Jaylen Warren PIT",
      "op": 13.6,
@@ -828,7 +828,7 @@
     {
      "slot": "K",
      "me": "Chase McLaughlin TB",
-     "mp": 8.46,
+     "mp": 8.41,
      "mi": "",
      "opp": "Will Reichard MIN",
      "op": 9.16,
@@ -848,7 +848,7 @@
      "p": "WR",
      "t": "NYG",
      "i": "",
-     "pr": 13.96
+     "pr": 13.87
     },
     {
      "n": "Jameson Williams",
@@ -862,7 +862,7 @@
      "p": "RB",
      "t": "NYG",
      "i": "",
-     "pr": 12.11
+     "pr": 11.99
     },
     {
      "n": "Joe Milton",
@@ -876,21 +876,21 @@
      "p": "TE",
      "t": "CLE",
      "i": "",
-     "pr": 10.72
+     "pr": 10.69
     },
     {
      "n": "Devaughn Vele",
      "p": "WR",
      "t": "NO",
      "i": "",
-     "pr": 8.84
+     "pr": 9.1
     },
     {
      "n": "Audric Estime",
      "p": "RB",
      "t": "NO",
      "i": "",
-     "pr": 6.14
+     "pr": 6.16
     },
     {
      "n": "Makai Lemon",
@@ -918,7 +918,7 @@
      "p": "RB",
      "t": "NE",
      "i": "",
-     "pr": 1.23
+     "pr": 2.04
     },
     {
      "n": "Roschon Johnson",
