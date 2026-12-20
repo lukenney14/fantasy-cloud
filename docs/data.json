@@ -1,5 +1,5 @@
 {
- "built": "2026-12-20T15:37:10.135187+00:00",
+ "built": "2026-12-20T16:05:08.689883+00:00",
  "week": 15,
  "leagues": [
   {
@@ -511,8 +511,8 @@
    "week": 15,
    "me": "lukekenney",
    "opp": "Didnt want any of yall",
-   "my_total": 127.49,
-   "opp_total": 142.24,
+   "my_total": 126.65,
+   "opp_total": 142.17,
    "h2h": [
     {
      "slot": "QB",
@@ -526,16 +526,16 @@
     {
      "slot": "RB",
      "me": "Rhamondre Stevenson NE",
-     "mp": 13.1,
+     "mp": 12.43,
      "mi": "",
      "opp": "Jonah Coleman DEN",
-     "op": 15.92,
+     "op": 15.87,
      "oi": ""
     },
     {
      "slot": "RB",
      "me": "Aaron Jones Sr. MIN",
-     "mp": 10.61,
+     "mp": 10.49,
      "mi": "",
      "opp": "Christian McCaffrey SF",
      "op": 21.15,
@@ -547,13 +547,13 @@
      "mp": 18.76,
      "mi": "",
      "opp": "Amon-Ra St. Brown DET",
-     "op": 18.4,
+     "op": 18.64,
      "oi": ""
     },
     {
      "slot": "WR",
      "me": "Justin Jefferson MIN",
-     "mp": 19.01,
+     "mp": 18.98,
      "mi": "",
      "opp": "Carnell Tate TEN",
      "op": 16.1,
@@ -565,7 +565,7 @@
      "mp": 11.29,
      "mi": "",
      "opp": "Travis Kelce KC",
-     "op": 11.82,
+     "op": 11.73,
      "oi": ""
     },
     {
@@ -583,7 +583,7 @@
      "mp": 12.02,
      "mi": "",
      "opp": "Brock Bowers LV",
-     "op": 16.68,
+     "op": 16.59,
      "oi": ""
     },
     {
@@ -592,13 +592,13 @@
      "mp": 8.96,
      "mi": "",
      "opp": "Will Reichard MIN",
-     "op": 10.1,
+     "op": 10.02,
      "oi": ""
     },
     {
      "slot": "DEF",
      "me": "Kansas City Chiefs KC",
-     "mp": 11.88,
+     "mp": 11.86,
      "mi": "",
      "opp": "Los Angeles Chargers LAC",
      "op": 3.57,
@@ -611,7 +611,7 @@
      "p": "QB",
      "t": "DAL",
      "i": "",
-     "pr": 18.1
+     "pr": 18.05
     },
     {
      "n": "Braelon Allen",
@@ -750,8 +750,8 @@
    "week": 15,
    "me": "lukekenney",
    "opp": "The Reign of Ringo",
-   "my_total": 143.09,
-   "opp_total": 140.45,
+   "my_total": 143.26,
+   "opp_total": 140.38,
    "h2h": [
     {
      "slot": "QB",
@@ -765,7 +765,7 @@
     {
      "slot": "RB",
      "me": "Kenneth Walker III KC",
-     "mp": 22.02,
+     "mp": 22.19,
      "mi": "",
      "opp": "D'Andre Swift CHI",
      "op": 13.69,
@@ -831,7 +831,7 @@
      "mp": 8.46,
      "mi": "",
      "opp": "Will Reichard MIN",
-     "op": 9.23,
+     "op": 9.16,
      "oi": ""
     }
    ],
@@ -841,7 +841,7 @@
      "p": "QB",
      "t": "MIN",
      "i": "",
-     "pr": 17.9
+     "pr": 17.77
     },
     {
      "n": "Malik Nabers",
@@ -855,7 +855,7 @@
      "p": "WR",
      "t": "DET",
      "i": "",
-     "pr": 12.28
+     "pr": 12.43
     },
     {
      "n": "Cam Skattebo",
@@ -918,7 +918,7 @@
      "p": "RB",
      "t": "NE",
      "i": "",
-     "pr": 1.24
+     "pr": 1.23
     },
     {
      "n": "Roschon Johnson",
@@ -936,7 +936,7 @@
     }
    ],
    "free": [
-    "Kirk Cousins (17.9) over Rome Odunze CHI (13.7) at FLEX"
+    "Kirk Cousins (17.8) over Rome Odunze CHI (13.7) at FLEX"
    ],
    "standings": [
     {
