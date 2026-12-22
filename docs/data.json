@@ -1,5 +1,5 @@
 {
- "built": "2026-12-22T17:30:31.725479+00:00",
+ "built": "2026-12-22T17:56:09.348060+00:00",
  "week": 16,
  "leagues": [
   {
@@ -510,13 +510,13 @@
    "week": 16,
    "me": "lukekenney",
    "opp": "Ryan I.",
-   "my_total": 132.5,
-   "opp_total": 132.19,
+   "my_total": 132.39,
+   "opp_total": 132.04,
    "h2h": [
     {
      "slot": "QB",
      "me": "Dak Prescott DAL",
-     "mp": 19.93,
+     "mp": 19.97,
      "mi": "",
      "opp": "Joe Burrow CIN",
      "op": 25.32,
@@ -525,19 +525,19 @@
     {
      "slot": "RB",
      "me": "Rhamondre Stevenson NE",
-     "mp": 15.13,
+     "mp": 15.08,
      "mi": "",
      "opp": "Derrick Henry BAL",
-     "op": 15.41,
+     "op": 15.43,
      "oi": ""
     },
     {
      "slot": "RB",
      "me": "Aaron Jones Sr. MIN",
-     "mp": 11.0,
+     "mp": 10.88,
      "mi": "",
      "opp": "Jordan Mason MIN",
-     "op": 9.12,
+     "op": 8.95,
      "oi": ""
     },
     {
@@ -555,7 +555,7 @@
      "mp": 17.83,
      "mi": "",
      "opp": "DJ Moore BUF",
-     "op": 14.02,
+     "op": 13.96,
      "oi": ""
     },
     {
@@ -570,16 +570,16 @@
     {
      "slot": "FLEX",
      "me": "Braelon Allen NYJ",
-     "mp": 11.0,
+     "mp": 10.92,
      "mi": "",
      "opp": "Dylan Sampson CLE",
-     "op": 6.91,
+     "op": 6.97,
      "oi": ""
     },
     {
      "slot": "FLEX",
      "me": "Cam Skattebo NYG",
-     "mp": 10.71,
+     "mp": 10.81,
      "mi": "",
      "opp": "Garrett Wilson NYJ",
      "op": 14.04,
@@ -610,21 +610,21 @@
      "p": "QB",
      "t": "LAC",
      "i": "",
-     "pr": 18.61
+     "pr": 18.67
     },
     {
      "n": "Davante Adams",
      "p": "WR",
      "t": "LAR",
      "i": "IR",
-     "pr": 14.26
+     "pr": 14.2
     },
     {
      "n": "Kyle Pitts Sr.",
      "p": "TE",
      "t": "ATL",
      "i": "",
-     "pr": 8.9
+     "pr": 8.78
     },
     {
      "n": "Germie Bernard",
@@ -649,8 +649,8 @@
     }
    ],
    "free": [
-    "Justin Herbert (18.6) over Braelon Allen NYJ (11.0) at FLEX",
-    "Davante Adams (14.3) over Braelon Allen NYJ (11.0) at FLEX"
+    "Justin Herbert (18.7) over Braelon Allen NYJ (10.9) at FLEX",
+    "Davante Adams (14.2) over Braelon Allen NYJ (10.9) at FLEX"
    ],
    "standings": [
     {
@@ -748,13 +748,13 @@
    "week": 16,
    "me": "lukekenney",
    "opp": "Cesar\u2019s Conquest",
-   "my_total": 138.44,
-   "opp_total": 159.46,
+   "my_total": 138.27,
+   "opp_total": 159.31,
    "h2h": [
     {
      "slot": "QB",
      "me": "C.J. Stroud HOU",
-     "mp": 17.25,
+     "mp": 17.13,
      "mi": "",
      "opp": "Josh Allen BUF",
      "op": 23.41,
@@ -763,16 +763,16 @@
     {
      "slot": "RB",
      "me": "Kenneth Walker III KC",
-     "mp": 19.19,
+     "mp": 19.04,
      "mi": "",
      "opp": "Jahmyr Gibbs DET",
-     "op": 27.3,
+     "op": 27.22,
      "oi": ""
     },
     {
      "slot": "RB",
      "me": "Chase Brown CIN",
-     "mp": 13.92,
+     "mp": 14.02,
      "mi": "Questionable",
      "opp": "Tony Pollard TEN",
      "op": 18.3,
@@ -820,7 +820,7 @@
      "mp": 14.79,
      "mi": "",
      "opp": "DeVonta Smith PHI",
-     "op": 13.69,
+     "op": 13.62,
      "oi": "Questionable"
     },
     {
@@ -839,7 +839,7 @@
      "p": "QB",
      "t": "MIN",
      "i": "",
-     "pr": 18.13
+     "pr": 18.11
     },
     {
      "n": "Jameson Williams",
@@ -867,35 +867,35 @@
      "p": "RB",
      "t": "NYG",
      "i": "",
-     "pr": 10.78
+     "pr": 10.88
     },
     {
      "n": "Devaughn Vele",
      "p": "WR",
      "t": "NO",
      "i": "",
-     "pr": 9.37
+     "pr": 9.43
     },
     {
      "n": "Audric Estime",
      "p": "RB",
      "t": "NO",
      "i": "",
-     "pr": 7.58
+     "pr": 7.71
     },
     {
      "n": "Dallas Goedert",
      "p": "TE",
      "t": "PHI",
      "i": "Out",
-     "pr": 7.02
+     "pr": 6.99
     },
     {
      "n": "Makai Lemon",
      "p": "WR",
      "t": "PHI",
      "i": "",
-     "pr": 6.81
+     "pr": 6.72
     },
     {
      "n": "Max Klare",
@@ -916,7 +916,7 @@
      "p": "RB",
      "t": "NE",
      "i": "",
-     "pr": 2.01
+     "pr": 1.99
     },
     {
      "n": "Roschon Johnson",
