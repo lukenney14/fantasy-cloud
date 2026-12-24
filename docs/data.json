@@ -1,5 +1,5 @@
 {
- "built": "2026-12-22T17:56:09.348060+00:00",
+ "built": "2026-12-24T17:12:32.364660+00:00",
  "week": 16,
  "leagues": [
   {
@@ -10,8 +10,8 @@
    "week": 16,
    "me": "Team Bonah",
    "opp": "LaPorta Potties",
-   "my_total": 118.21,
-   "opp_total": 135.93,
+   "my_total": 122.72,
+   "opp_total": 137.74,
    "h2h": [
     {
      "slot": "QB",
@@ -28,22 +28,22 @@
      "mp": 12.22,
      "mi": "Questionable",
      "opp": "Derrick Henry",
-     "op": 15.39,
+     "op": 15.38,
      "oi": "Active"
     },
     {
      "slot": "RB",
      "me": "Aaron Jones Sr.",
      "mp": 10.53,
-     "mi": "Active",
+     "mi": "Questionable",
      "opp": "Chuba Hubbard",
-     "op": 18.88,
+     "op": 18.89,
      "oi": "Active"
     },
     {
      "slot": "WR",
      "me": "CeeDee Lamb",
-     "mp": 19.49,
+     "mp": 19.62,
      "mi": "Active",
      "opp": "Ja'Marr Chase",
      "op": 20.59,
@@ -62,7 +62,7 @@
      "slot": "TE",
      "me": "Brock Bowers",
      "mp": 16.69,
-     "mi": "Active",
+     "mi": "Questionable",
      "opp": "Sam LaPorta",
      "op": 9.83,
      "oi": "Active"
@@ -74,21 +74,21 @@
      "mi": "Active",
      "opp": "Bhayshul Tuten",
      "op": 18.24,
-     "oi": "Active"
+     "oi": "Questionable"
     },
     {
      "slot": "FLEX",
      "me": "Deebo Samuel Sr.",
      "mp": 12.63,
      "mi": "Questionable",
-     "opp": "Jaylen Waddle",
-     "op": 9.81,
+     "opp": "Tank Bigsby",
+     "op": 11.62,
      "oi": "Active"
     },
     {
      "slot": "D/ST",
-     "me": "Chiefs D/ST",
-     "mp": 3.48,
+     "me": "Saints D/ST",
+     "mp": 7.86,
      "mi": "",
      "opp": "Seahawks D/ST",
      "op": 7.03,
@@ -101,7 +101,7 @@
      "p": "QB",
      "t": "DAL",
      "slot": "BN",
-     "pr": 17.96,
+     "pr": 18.0,
      "i": "Active"
     },
     {
@@ -117,7 +117,7 @@
      "p": "RB",
      "t": "LAR",
      "slot": "BN",
-     "pr": 9.2,
+     "pr": 9.39,
      "i": "Active"
     },
     {
@@ -133,16 +133,16 @@
      "p": "TE",
      "t": "ATL",
      "slot": "BN",
-     "pr": 8.03,
-     "i": "Active"
+     "pr": 7.65,
+     "i": "Questionable"
     },
     {
-     "n": "Malachi Fields",
-     "p": "WR",
-     "t": "NYG",
+     "n": "Chiefs D/ST",
+     "p": "D/ST",
+     "t": "KC",
      "slot": "BN",
-     "pr": 7.61,
-     "i": "Active"
+     "pr": 3.48,
+     "i": ""
     },
     {
      "n": "Isiah Pacheco",
@@ -246,8 +246,8 @@
    "week": 16,
    "me": "Yurang Diesel",
    "opp": "Peanut Butta Windex",
-   "my_total": 122.32,
-   "opp_total": 122.64,
+   "my_total": 122.37,
+   "opp_total": 125.77,
    "h2h": [
     {
      "slot": "QB",
@@ -262,7 +262,7 @@
      "slot": "RB",
      "me": "Bhayshul Tuten",
      "mp": 18.24,
-     "mi": "Active",
+     "mi": "Questionable",
      "opp": "Jahmyr Gibbs",
      "op": 26.49,
      "oi": "Active"
@@ -281,17 +281,17 @@
      "me": "Ja'Marr Chase",
      "mp": 20.59,
      "mi": "Active",
-     "opp": "Rashee Rice",
-     "op": 8.83,
+     "opp": "Malik Nabers",
+     "op": 15.01,
      "oi": "Active"
     },
     {
      "slot": "WR",
-     "me": "KC Concepcion",
-     "mp": 11.19,
+     "me": "Nico Collins",
+     "mp": 12.45,
      "mi": "Active",
-     "opp": "Malik Nabers",
-     "op": 15.01,
+     "opp": "Elic Ayomanor",
+     "op": 11.96,
      "oi": "Active"
     },
     {
@@ -305,17 +305,17 @@
     },
     {
      "slot": "FLEX",
-     "me": "Nico Collins",
-     "mp": 13.07,
-     "mi": "Active",
+     "me": "KC Concepcion",
+     "mp": 11.19,
+     "mi": "Questionable",
      "opp": "Josh Jacobs",
      "op": 15.86,
      "oi": "Questionable"
     },
     {
      "slot": "D/ST",
-     "me": "Commanders D/ST",
-     "mp": 6.33,
+     "me": "Chargers D/ST",
+     "mp": 7.0,
      "mi": "",
      "opp": "Seahawks D/ST",
      "op": 7.03,
@@ -337,7 +337,7 @@
      "p": "QB",
      "t": "CAR",
      "slot": "BN",
-     "pr": 15.11,
+     "pr": 15.12,
      "i": "Active"
     },
     {
@@ -345,7 +345,7 @@
      "p": "RB",
      "t": "LAR",
      "slot": "BN",
-     "pr": 9.2,
+     "pr": 9.39,
      "i": "Active"
     },
     {
@@ -361,8 +361,16 @@
      "p": "WR",
      "t": "DAL",
      "slot": "BN",
-     "pr": 7.27,
+     "pr": 7.9,
      "i": "Active"
+    },
+    {
+     "n": "Commanders D/ST",
+     "p": "D/ST",
+     "t": "WSH",
+     "slot": "BN",
+     "pr": 6.27,
+     "i": ""
     },
     {
      "n": "Alvin Kamara",
@@ -371,14 +379,6 @@
      "slot": "BN",
      "pr": 4.33,
      "i": "Active"
-    },
-    {
-     "n": "Jaylen Wright",
-     "p": "RB",
-     "t": "MIA",
-     "slot": "BN",
-     "pr": 3.5,
-     "i": "Questionable"
     },
     {
      "n": "Michael Pittman Jr.",
@@ -398,7 +398,7 @@
     }
    ],
    "free": [
-    "Bryce Young (15.1) over Nico Collins (13.1) at FLEX"
+    "Bryce Young (15.1) over KC Concepcion (11.2) at FLEX"
    ],
    "standings": [
     {
@@ -510,32 +510,32 @@
    "week": 16,
    "me": "lukekenney",
    "opp": "Ryan I.",
-   "my_total": 132.39,
-   "opp_total": 132.04,
+   "my_total": 132.75,
+   "opp_total": 131.71,
    "h2h": [
     {
      "slot": "QB",
      "me": "Dak Prescott DAL",
-     "mp": 19.97,
+     "mp": 20.52,
      "mi": "",
      "opp": "Joe Burrow CIN",
-     "op": 25.32,
-     "oi": ""
+     "op": 25.44,
+     "oi": "Questionable"
     },
     {
      "slot": "RB",
      "me": "Rhamondre Stevenson NE",
-     "mp": 15.08,
-     "mi": "",
+     "mp": 14.99,
+     "mi": "Questionable",
      "opp": "Derrick Henry BAL",
-     "op": 15.43,
+     "op": 14.02,
      "oi": ""
     },
     {
      "slot": "RB",
      "me": "Aaron Jones Sr. MIN",
      "mp": 10.88,
-     "mi": "",
+     "mi": "Questionable",
      "opp": "Jordan Mason MIN",
      "op": 8.95,
      "oi": ""
@@ -543,10 +543,10 @@
     {
      "slot": "WR",
      "me": "Matthew Golden GB",
-     "mp": 17.88,
+     "mp": 17.63,
      "mi": "",
      "opp": "Jaxon Smith-Njigba SEA",
-     "op": 23.02,
+     "op": 22.58,
      "oi": ""
     },
     {
@@ -561,37 +561,37 @@
     {
      "slot": "TE",
      "me": "Tyler Warren IND",
-     "mp": 11.58,
-     "mi": "Questionable",
+     "mp": 11.52,
+     "mi": "",
      "opp": "Tyler Higbee LAR",
-     "op": 5.14,
+     "op": 6.48,
      "oi": ""
     },
     {
      "slot": "FLEX",
      "me": "Braelon Allen NYJ",
-     "mp": 10.92,
+     "mp": 11.03,
      "mi": "",
      "opp": "Dylan Sampson CLE",
-     "op": 6.97,
+     "op": 6.96,
      "oi": ""
     },
     {
      "slot": "FLEX",
      "me": "Cam Skattebo NYG",
-     "mp": 10.81,
+     "mp": 10.87,
      "mi": "",
      "opp": "Garrett Wilson NYJ",
-     "op": 14.04,
+     "op": 14.09,
      "oi": ""
     },
     {
      "slot": "K",
      "me": "Cam Little JAX",
-     "mp": 11.54,
+     "mp": 11.58,
      "mi": "",
      "opp": "Brandon Aubrey DAL",
-     "op": 10.67,
+     "op": 10.73,
      "oi": ""
     },
     {
@@ -600,7 +600,7 @@
      "mp": 5.9,
      "mi": "",
      "opp": "Houston Texans HOU",
-     "op": 8.54,
+     "op": 8.5,
      "oi": ""
     }
    ],
@@ -610,35 +610,35 @@
      "p": "QB",
      "t": "LAC",
      "i": "",
-     "pr": 18.67
-    },
-    {
-     "n": "Davante Adams",
-     "p": "WR",
-     "t": "LAR",
-     "i": "IR",
-     "pr": 14.2
+     "pr": 18.65
     },
     {
      "n": "Kyle Pitts Sr.",
      "p": "TE",
      "t": "ATL",
-     "i": "",
-     "pr": 8.78
+     "i": "Questionable",
+     "pr": 8.53
     },
     {
      "n": "Germie Bernard",
      "p": "WR",
      "t": "PIT",
      "i": "",
-     "pr": 6.66
+     "pr": 6.73
     },
     {
      "n": "Michael Pittman Jr.",
      "p": "WR",
      "t": "PIT",
      "i": "",
-     "pr": 2.96
+     "pr": 2.99
+    },
+    {
+     "n": "Davante Adams",
+     "p": "WR",
+     "t": "LAR",
+     "i": "IR",
+     "pr": 0.0
     },
     {
      "n": "Kenny Gainwell",
@@ -649,8 +649,7 @@
     }
    ],
    "free": [
-    "Justin Herbert (18.7) over Braelon Allen NYJ (10.9) at FLEX",
-    "Davante Adams (14.2) over Braelon Allen NYJ (10.9) at FLEX"
+    "Justin Herbert (18.6) over Braelon Allen NYJ (11.0) at FLEX"
    ],
    "standings": [
     {
@@ -748,13 +747,13 @@
    "week": 16,
    "me": "lukekenney",
    "opp": "Cesar\u2019s Conquest",
-   "my_total": 138.27,
-   "opp_total": 159.31,
+   "my_total": 136.83,
+   "opp_total": 160.01,
    "h2h": [
     {
      "slot": "QB",
      "me": "C.J. Stroud HOU",
-     "mp": 17.13,
+     "mp": 15.83,
      "mi": "",
      "opp": "Josh Allen BUF",
      "op": 23.41,
@@ -766,34 +765,34 @@
      "mp": 19.04,
      "mi": "",
      "opp": "Jahmyr Gibbs DET",
-     "op": 27.22,
+     "op": 27.27,
      "oi": ""
     },
     {
      "slot": "RB",
      "me": "Chase Brown CIN",
-     "mp": 14.02,
+     "mp": 14.03,
      "mi": "Questionable",
      "opp": "Tony Pollard TEN",
-     "op": 18.3,
+     "op": 18.25,
      "oi": ""
     },
     {
      "slot": "WR",
      "me": "Matthew Golden GB",
-     "mp": 17.92,
+     "mp": 17.66,
      "mi": "",
      "opp": "Tee Higgins CIN",
-     "op": 16.81,
+     "op": 17.19,
      "oi": ""
     },
     {
      "slot": "WR",
      "me": "Christian Watson GB",
-     "mp": 16.65,
-     "mi": "",
+     "mp": 16.77,
+     "mi": "Questionable",
      "opp": "Jaxon Smith-Njigba SEA",
-     "op": 23.06,
+     "op": 22.62,
      "oi": ""
     },
     {
@@ -808,28 +807,28 @@
     {
      "slot": "FLEX",
      "me": "Malik Nabers NYG",
-     "mp": 16.39,
+     "mp": 16.42,
      "mi": "",
      "opp": "Tetairoa McMillan CAR",
-     "op": 14.97,
+     "op": 15.16,
      "oi": ""
     },
     {
      "slot": "FLEX",
      "me": "Chris Olave NO",
-     "mp": 14.79,
+     "mp": 14.75,
      "mi": "",
-     "opp": "DeVonta Smith PHI",
-     "op": 13.62,
-     "oi": "Questionable"
+     "opp": "Blake Corum LAR",
+     "op": 13.79,
+     "oi": ""
     },
     {
      "slot": "K",
      "me": "Chase McLaughlin TB",
      "mp": 9.01,
      "mi": "",
-     "opp": "Spencer Shrader IND",
-     "op": 9.77,
+     "opp": "Matt Gay LV",
+     "op": 10.17,
      "oi": ""
     }
    ],
@@ -846,70 +845,77 @@
      "p": "WR",
      "t": "DET",
      "i": "",
-     "pr": 14.27
+     "pr": 14.35
     },
     {
      "n": "Rome Odunze",
      "p": "WR",
      "t": "CHI",
      "i": "",
-     "pr": 13.96
+     "pr": 13.82
+    },
+    {
+     "n": "Will Howard",
+     "p": "QB",
+     "t": "PIT",
+     "i": "",
+     "pr": 12.66
     },
     {
      "n": "Harold Fannin Jr.",
      "p": "TE",
      "t": "CLE",
      "i": "",
-     "pr": 12.46
+     "pr": 12.55
     },
     {
      "n": "Cam Skattebo",
      "p": "RB",
      "t": "NYG",
      "i": "",
-     "pr": 10.88
+     "pr": 10.94
     },
     {
      "n": "Devaughn Vele",
      "p": "WR",
      "t": "NO",
      "i": "",
-     "pr": 9.43
+     "pr": 8.22
     },
     {
      "n": "Audric Estime",
      "p": "RB",
      "t": "NO",
      "i": "",
-     "pr": 7.71
+     "pr": 7.77
     },
     {
      "n": "Dallas Goedert",
      "p": "TE",
      "t": "PHI",
-     "i": "Out",
-     "pr": 6.99
+     "i": "",
+     "pr": 6.43
     },
     {
      "n": "Makai Lemon",
      "p": "WR",
      "t": "PHI",
      "i": "",
-     "pr": 6.72
+     "pr": 6.11
     },
     {
      "n": "Max Klare",
      "p": "TE",
      "t": "LAR",
      "i": "",
-     "pr": 3.59
+     "pr": 3.5
     },
     {
      "n": "Roman Wilson",
      "p": "WR",
      "t": "PIT",
      "i": "",
-     "pr": 3.4
+     "pr": 3.43
     },
     {
      "n": "Corey Kiner",
@@ -923,18 +929,11 @@
      "p": "RB",
      "t": "CHI",
      "i": "",
-     "pr": 0.43
-    },
-    {
-     "n": "Joe Milton",
-     "p": "QB",
-     "t": "PHI",
-     "i": "Questionable",
-     "pr": 0.0
+     "pr": 0.35
     }
    ],
    "free": [
-    "Kirk Cousins (18.1) over Malik Nabers NYG (16.4) at FLEX"
+    "Kirk Cousins (18.1) over C.J. Stroud HOU (15.8) at QB"
    ],
    "standings": [
     {
