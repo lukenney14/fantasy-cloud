@@ -1,5 +1,5 @@
 {
- "built": "2026-12-27T17:21:00.665703+00:00",
+ "built": "2026-12-27T19:35:17.487503+00:00",
  "week": 16,
  "leagues": [
   {
@@ -254,7 +254,7 @@
    "week": 16,
    "me": "Yurang Diesel",
    "opp": "Peanut Butta Windex",
-   "my_total": 122.41,
+   "my_total": 122.42,
    "opp_total": 126.15,
    "h2h": [
     {
@@ -314,7 +314,7 @@
     {
      "slot": "FLEX",
      "me": "KC Concepcion",
-     "mp": 11.21,
+     "mp": 11.22,
      "mi": "Active",
      "opp": "Josh Jacobs",
      "op": 15.85,
@@ -518,13 +518,13 @@
    "week": 16,
    "me": "lukekenney",
    "opp": "Ryan I.",
-   "my_total": 133.05,
-   "opp_total": 137.67,
+   "my_total": 133.44,
+   "opp_total": 137.72,
    "h2h": [
     {
      "slot": "QB",
      "me": "Dak Prescott DAL",
-     "mp": 20.94,
+     "mp": 21.23,
      "mi": "",
      "opp": "Joe Burrow CIN",
      "op": 25.55,
@@ -545,7 +545,7 @@
      "mp": 10.88,
      "mi": "",
      "opp": "Brian Robinson Jr. ATL",
-     "op": 12.62,
+     "op": 12.57,
      "oi": ""
     },
     {
@@ -596,10 +596,10 @@
     {
      "slot": "K",
      "me": "Cam Little JAX",
-     "mp": 11.58,
+     "mp": 11.68,
      "mi": "",
      "opp": "Brandon Aubrey DAL",
-     "op": 10.81,
+     "op": 10.91,
      "oi": ""
     },
     {
@@ -618,14 +618,14 @@
      "p": "QB",
      "t": "LAC",
      "i": "",
-     "pr": 18.83
+     "pr": 18.74
     },
     {
      "n": "Kyle Pitts Sr.",
      "p": "TE",
      "t": "ATL",
      "i": "",
-     "pr": 10.14
+     "pr": 10.06
     },
     {
      "n": "Germie Bernard",
@@ -657,7 +657,7 @@
     }
    ],
    "free": [
-    "Justin Herbert (18.8) over Braelon Allen NYJ (11.0) at FLEX"
+    "Justin Herbert (18.7) over Braelon Allen NYJ (11.0) at FLEX"
    ],
    "standings": [
     {
@@ -755,7 +755,7 @@
    "week": 16,
    "me": "lukekenney",
    "opp": "Cesar\u2019s Conquest",
-   "my_total": 135.41,
+   "my_total": 135.37,
    "opp_total": 160.62,
    "h2h": [
     {
@@ -833,7 +833,7 @@
     {
      "slot": "K",
      "me": "Chase McLaughlin TB",
-     "mp": 8.89,
+     "mp": 8.85,
      "mi": "",
      "opp": "Matt Gay LV",
      "op": 10.17,
