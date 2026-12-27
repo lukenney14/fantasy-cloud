@@ -1,5 +1,5 @@
 {
- "built": "2026-12-27T16:52:27.334803+00:00",
+ "built": "2026-12-27T17:21:00.665703+00:00",
  "week": 16,
  "leagues": [
   {
@@ -11,7 +11,7 @@
    "me": "Team Bonah",
    "opp": "LaPorta Potties",
    "my_total": 119.36,
-   "opp_total": 138.01,
+   "opp_total": 137.43,
    "h2h": [
     {
      "slot": "QB",
@@ -37,7 +37,7 @@
      "mp": 10.53,
      "mi": "Active",
      "opp": "Chuba Hubbard",
-     "op": 19.49,
+     "op": 18.91,
      "oi": "Active"
     },
     {
@@ -141,7 +141,7 @@
      "p": "RB",
      "t": "DET",
      "slot": "IR",
-     "pr": 1.97,
+     "pr": 1.98,
      "i": "Questionable"
     },
     {
@@ -255,7 +255,7 @@
    "me": "Yurang Diesel",
    "opp": "Peanut Butta Windex",
    "my_total": 122.41,
-   "opp_total": 126.12,
+   "opp_total": 126.15,
    "h2h": [
     {
      "slot": "QB",
@@ -272,7 +272,7 @@
      "mp": 18.24,
      "mi": "Active",
      "opp": "Jahmyr Gibbs",
-     "op": 26.48,
+     "op": 26.51,
      "oi": "Active"
     },
     {
@@ -518,7 +518,7 @@
    "week": 16,
    "me": "lukekenney",
    "opp": "Ryan I.",
-   "my_total": 133.11,
+   "my_total": 133.05,
    "opp_total": 137.67,
    "h2h": [
     {
@@ -536,7 +536,7 @@
      "mp": 14.98,
      "mi": "",
      "opp": "Derrick Henry BAL",
-     "op": 13.99,
+     "op": 13.93,
      "oi": ""
     },
     {
@@ -545,7 +545,7 @@
      "mp": 10.88,
      "mi": "",
      "opp": "Brian Robinson Jr. ATL",
-     "op": 12.56,
+     "op": 12.62,
      "oi": ""
     },
     {
@@ -587,7 +587,7 @@
     {
      "slot": "FLEX",
      "me": "Cam Skattebo NYG",
-     "mp": 10.87,
+     "mp": 10.81,
      "mi": "",
      "opp": "Garrett Wilson NYJ",
      "op": 14.1,
@@ -618,14 +618,14 @@
      "p": "QB",
      "t": "LAC",
      "i": "",
-     "pr": 18.78
+     "pr": 18.83
     },
     {
      "n": "Kyle Pitts Sr.",
      "p": "TE",
      "t": "ATL",
      "i": "",
-     "pr": 9.6
+     "pr": 10.14
     },
     {
      "n": "Germie Bernard",
@@ -755,8 +755,8 @@
    "week": 16,
    "me": "lukekenney",
    "opp": "Cesar\u2019s Conquest",
-   "my_total": 135.29,
-   "opp_total": 160.57,
+   "my_total": 135.41,
+   "opp_total": 160.62,
    "h2h": [
     {
      "slot": "QB",
@@ -773,13 +773,13 @@
      "mp": 19.06,
      "mi": "",
      "opp": "Jahmyr Gibbs DET",
-     "op": 27.27,
+     "op": 27.26,
      "oi": ""
     },
     {
      "slot": "RB",
      "me": "Cam Skattebo NYG",
-     "mp": 10.94,
+     "mp": 10.88,
      "mi": "",
      "opp": "Blake Corum LAR",
      "op": 13.75,
@@ -815,16 +815,16 @@
     {
      "slot": "FLEX",
      "me": "Malik Nabers NYG",
-     "mp": 16.48,
+     "mp": 16.42,
      "mi": "",
      "opp": "Tetairoa McMillan CAR",
-     "op": 14.99,
+     "op": 15.05,
      "oi": ""
     },
     {
      "slot": "FLEX",
      "me": "Chris Olave NO",
-     "mp": 14.76,
+     "mp": 15.0,
      "mi": "",
      "opp": "Tony Pollard TEN",
      "op": 18.24,
@@ -863,6 +863,13 @@
      "pr": 13.75
     },
     {
+     "n": "Will Howard",
+     "p": "QB",
+     "t": "PIT",
+     "i": "",
+     "pr": 12.83
+    },
+    {
      "n": "Harold Fannin Jr.",
      "p": "TE",
      "t": "CLE",
@@ -870,25 +877,18 @@
      "pr": 12.77
     },
     {
-     "n": "Will Howard",
-     "p": "QB",
-     "t": "PIT",
-     "i": "",
-     "pr": 12.75
-    },
-    {
      "n": "Devaughn Vele",
      "p": "WR",
      "t": "NO",
      "i": "",
-     "pr": 8.25
+     "pr": 8.38
     },
     {
      "n": "Audric Estime",
      "p": "RB",
      "t": "NO",
      "i": "",
-     "pr": 7.75
+     "pr": 7.77
     },
     {
      "n": "Joe Mixon",
@@ -941,7 +941,7 @@
     }
    ],
    "free": [
-    "Kirk Cousins (17.9) over Chris Olave NO (14.8) at FLEX"
+    "Kirk Cousins (17.9) over Chris Olave NO (15.0) at FLEX"
    ],
    "standings": [
     {
