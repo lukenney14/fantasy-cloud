@@ -1,5 +1,5 @@
 {
- "built": "2026-12-29T17:55:12.300490+00:00",
+ "built": "2026-12-29T18:44:42.134434+00:00",
  "week": 17,
  "leagues": [
   {
@@ -518,13 +518,13 @@
    "week": 17,
    "me": "lukekenney",
    "opp": "Ryan I.",
-   "my_total": 129.64,
-   "opp_total": 129.08,
+   "my_total": 129.93,
+   "opp_total": 129.13,
    "h2h": [
     {
      "slot": "QB",
      "me": "Dak Prescott DAL",
-     "mp": 22.85,
+     "mp": 23.17,
      "mi": "",
      "opp": "Joe Burrow CIN",
      "op": 27.63,
@@ -587,7 +587,7 @@
     {
      "slot": "FLEX",
      "me": "Cam Skattebo NYG",
-     "mp": 10.8,
+     "mp": 10.73,
      "mi": "",
      "opp": "Garrett Wilson NYJ",
      "op": 12.58,
@@ -596,10 +596,10 @@
     {
      "slot": "K",
      "me": "Cam Little JAX",
-     "mp": 10.19,
+     "mp": 10.23,
      "mi": "",
      "opp": "Brandon Aubrey DAL",
-     "op": 9.91,
+     "op": 9.96,
      "oi": ""
     },
     {
@@ -755,7 +755,7 @@
    "week": 17,
    "me": "lukekenney",
    "opp": "Cesar\u2019s Conquest",
-   "my_total": 132.86,
+   "my_total": 132.74,
    "opp_total": 162.29,
    "h2h": [
     {
@@ -779,7 +779,7 @@
     {
      "slot": "RB",
      "me": "Cam Skattebo NYG",
-     "mp": 10.86,
+     "mp": 10.79,
      "mi": "",
      "opp": "Tony Pollard TEN",
      "op": 14.43,
@@ -806,7 +806,7 @@
     {
      "slot": "TE",
      "me": "George Kittle SF",
-     "mp": 13.62,
+     "mp": 13.58,
      "mi": "",
      "opp": "Travis Kelce KC",
      "op": 12.34,
@@ -815,7 +815,7 @@
     {
      "slot": "FLEX",
      "me": "Malik Nabers NYG",
-     "mp": 16.94,
+     "mp": 16.93,
      "mi": "",
      "opp": "Tetairoa McMillan CAR",
      "op": 14.88,
@@ -895,14 +895,14 @@
      "p": "TE",
      "t": "PHI",
      "i": "",
-     "pr": 6.82
+     "pr": 6.84
     },
     {
      "n": "Makai Lemon",
      "p": "WR",
      "t": "PHI",
      "i": "",
-     "pr": 6.55
+     "pr": 6.58
     },
     {
      "n": "Max Klare",
