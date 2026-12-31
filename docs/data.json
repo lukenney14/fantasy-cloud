@@ -1,5 +1,5 @@
 {
- "built": "2026-12-31T17:50:52.685945+00:00",
+ "built": "2026-12-31T18:36:27.321755+00:00",
  "week": 17,
  "leagues": [
   {
@@ -518,7 +518,7 @@
    "week": 17,
    "me": "lukekenney",
    "opp": "Commisioner\u2019s Exempt List",
-   "my_total": 130.99,
+   "my_total": 131.01,
    "opp_total": 0.0,
    "h2h": [
     {
@@ -605,7 +605,7 @@
     {
      "slot": "DEF",
      "me": "Kansas City Chiefs KC",
-     "mp": 8.31,
+     "mp": 8.33,
      "mi": "",
      "opp": "EMPTY",
      "op": 0.0,
@@ -618,7 +618,7 @@
      "p": "QB",
      "t": "LAC",
      "i": "",
-     "pr": 14.0
+     "pr": 14.11
     },
     {
      "n": "Kyle Pitts Sr.",
@@ -657,7 +657,7 @@
     }
    ],
    "free": [
-    "Justin Herbert (14.0) over Braelon Allen NYJ (9.4) at FLEX"
+    "Justin Herbert (14.1) over Braelon Allen NYJ (9.4) at FLEX"
    ],
    "standings": [
     {
@@ -755,22 +755,22 @@
    "week": 17,
    "me": "lukekenney",
    "opp": "JD Maxxed Team",
-   "my_total": 131.66,
-   "opp_total": 118.55,
+   "my_total": 131.61,
+   "opp_total": 119.99,
    "h2h": [
     {
      "slot": "QB",
      "me": "Kirk Cousins MIN",
      "mp": 16.66,
      "mi": "",
-     "opp": "Baker Mayfield TB",
-     "op": 12.85,
+     "opp": "Sam Darnold SEA",
+     "op": 17.04,
      "oi": ""
     },
     {
      "slot": "RB",
      "me": "Kenneth Walker III KC",
-     "mp": 19.67,
+     "mp": 19.79,
      "mi": "",
      "opp": "Jonathan Taylor IND",
      "op": 13.52,
@@ -779,10 +779,10 @@
     {
      "slot": "RB",
      "me": "Audric Estime NO",
-     "mp": 11.39,
+     "mp": 11.33,
      "mi": "Questionable",
      "opp": "Christian McCaffrey SF",
-     "op": 21.35,
+     "op": 21.44,
      "oi": ""
     },
     {
@@ -790,8 +790,8 @@
      "me": "Matthew Golden GB",
      "mp": 15.76,
      "mi": "",
-     "opp": "DK Metcalf PIT",
-     "op": 10.15,
+     "opp": "Marvin Harrison Jr. HOU",
+     "op": 6.53,
      "oi": ""
     },
     {
@@ -806,7 +806,7 @@
     {
      "slot": "TE",
      "me": "George Kittle SF",
-     "mp": 12.85,
+     "mp": 12.73,
      "mi": "",
      "opp": "Tyler Warren IND",
      "op": 9.88,
@@ -817,17 +817,17 @@
      "me": "Malik Nabers NYG",
      "mp": 16.47,
      "mi": "",
-     "opp": "Braelon Allen NYJ",
-     "op": 9.44,
+     "opp": "DK Metcalf PIT",
+     "op": 10.15,
      "oi": ""
     },
     {
      "slot": "FLEX",
      "me": "Chris Olave NO",
-     "mp": 15.58,
+     "mp": 15.59,
      "mi": "",
      "opp": "Omarion Hampton LAC",
-     "op": 11.95,
+     "op": 12.01,
      "oi": ""
     },
     {
@@ -836,7 +836,7 @@
      "mp": 7.72,
      "mi": "",
      "opp": "Tyler Bass BUF",
-     "op": 8.9,
+     "op": 8.91,
      "oi": ""
     }
    ],
@@ -895,14 +895,14 @@
      "p": "TE",
      "t": "PHI",
      "i": "",
-     "pr": 6.36
+     "pr": 6.32
     },
     {
      "n": "Makai Lemon",
      "p": "WR",
      "t": "PHI",
      "i": "",
-     "pr": 6.1
+     "pr": 6.05
     },
     {
      "n": "Max Klare",
@@ -941,7 +941,7 @@
     }
    ],
    "free": [
-    "Chase Brown (13.7) over Audric Estime NO (11.4) at RB"
+    "Chase Brown (13.7) over Audric Estime NO (11.3) at RB"
    ],
    "standings": [
     {
